@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Run demo (module)",
+      "type": "python",
+      "request": "launch",
+      "module": "app.main",                // ← run as a module
+      "cwd": "${workspaceFolder}",         // run from project root
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "OPENAI_API_KEY": "<OPENAI_API_KEY>",
+        "OPENAI_MODEL": "gpt-4o-mini"
+      }
+    }
+  ]
+}
